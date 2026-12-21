@@ -1,10 +1,22 @@
-- 👋 Hi, I’m Jason.
-- 👀 I’m interested in learning coding!
-- 🌱 I’m currently learning HTML, CSS, JavaScript, Java and Python.
-- 💞️ I’m looking to collaborate on ...
-- 📫 jason.ccfu@gmail.com
+![Jason Chen](https://raw.githubusercontent.com/Jasonccfu/Jasonccfu/main/profile-banner.svg)
 
-<!---
-Jasonccfu/Jasonccfu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Hi, I'm Jason
+
+Seattle | [Website](https://jasonccfu.com) | [Email](mailto:jason.ccfu@gmail.com)
+
+I enjoy learning to code and building web projects and developer tools. I'm open to collaborating and sharing what I learn.
+
+### Exploring & building with
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white) ![Java](https://img.shields.io/badge/Java-355C7D?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+## Selected projects
+
+| Project | What it is |
+| --- | --- |
+| [Switcher](https://github.com/Jasonccfu/switcher) | Early-stage VS Code extension for switching Codex and Claude Code profiles. |
+| [React Portfolio](https://github.com/Jasonccfu/react-portfolio) | A portfolio project built with React. |
+| [Book Search Engine](https://github.com/Jasonccfu/book-search-engine) | A client and server project for searching books. |
+
+[Explore more repositories](https://github.com/Jasonccfu?tab=repositories)
