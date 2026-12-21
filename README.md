@@ -1,4 +1,4 @@
-![Jasonccfu](https://raw.githubusercontent.com/Jasonccfu/Jasonccfu/main/profile-banner.svg)
+![Jasonccfu](https://raw.githubusercontent.com/Jasonccfu/Jasonccfu/main/profile-banner.svg?v=2)
 
 ## Hi, I'm Jasonccfu
 
