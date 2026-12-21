@@ -1,6 +1,6 @@
-![Jason Chen](https://raw.githubusercontent.com/Jasonccfu/Jasonccfu/main/profile-banner.svg)
+![Jasonccfu](https://raw.githubusercontent.com/Jasonccfu/Jasonccfu/main/profile-banner.svg)
 
-## Hi, I'm Jason
+## Hi, I'm Jasonccfu
 
 Seattle | [Website](https://jasonccfu.com) | [Email](mailto:jason.ccfu@gmail.com)
 
