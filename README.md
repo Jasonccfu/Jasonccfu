@@ -6,6 +6,17 @@ Seattle | [Website](https://jasonccfu.com) | [Email](mailto:jason.ccfu@gmail.com
 
 I enjoy learning to code and building web projects and developer tools. I'm open to collaborating and sharing what I learn.
 
+## GitHub activity
+
+<p>
+  <img height="165" alt="GitHub statistics" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Jasonccfu&show_icons=true&theme=dark&hide_border=true" />
+<img height="165" alt="GitHub contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=Jasonccfu&theme=dark&hide_border=true" />
+</p>
+
+<img height="165" alt="Top languages in public repositories" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Jasonccfu&layout=compact&theme=dark&hide_border=true&langs_count=8" />
+
+<sub>Based on available GitHub data. Languages reflect public repository code.</sub>
+
 ### Exploring & building with
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
